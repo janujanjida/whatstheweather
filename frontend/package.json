@@ -1,0 +1,26 @@
+{
+  "name": "whats-the-weather-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/devAutoPort.mjs",
+    "build": "next build",
+    "start": "next start",
+    "genabi": "node scripts/genabi.mjs"
+  },
+  "dependencies": {
+    "@zama-fhe/relayer-sdk": "0.2.0",
+    "ethers": "^6.13.4",
+    "idb": "^8.0.0",
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@fhevm/mock-utils": "0.1.0",
+    "@types/react": "19.1.15",
+    "babel-plugin-react-compiler": "^19.1.0-rc.3",
+    "get-port": "^7.1.0",
+    "typescript": "^5.4.5"
+  }
+}

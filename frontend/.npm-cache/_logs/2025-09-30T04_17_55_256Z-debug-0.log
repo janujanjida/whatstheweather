@@ -1,0 +1,40 @@
+0 verbose cli D:\node\node.exe D:\node\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:D:\node\node_modules\npm\npmrc
+4 silly config load:file:D:\self\zama\zama_template\WhatsTheWeather\frontend\.npmrc
+5 silly config load:file:C:\Users\鲁\.npmrc
+6 silly config load:file:C:\Users\鲁\.npm-global\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--no-audit" "--no-fund" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\self\zama\zama_template\WhatsTheWeather\frontend\.npm-cache\_logs\2025-09-30T04_17_55_256Z-
+10 verbose logfile D:\self\zama\zama_template\WhatsTheWeather\frontend\.npm-cache\_logs\2025-09-30T04_17_55_256Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 verbose stack Error: EPERM: operation not permitted, unlink 'D:\self\zama\zama_template\WhatsTheWeather\frontend\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node'
+15 error code EPERM
+16 error syscall unlink
+17 error path D:\self\zama\zama_template\WhatsTheWeather\frontend\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+18 error errno -4048
+19 error [Error: EPERM: operation not permitted, unlink 'D:\self\zama\zama_template\WhatsTheWeather\frontend\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node'] {
+19 error   errno: -4048,
+19 error   code: 'EPERM',
+19 error   syscall: 'unlink',
+19 error   path: 'D:\\self\\zama\\zama_template\\WhatsTheWeather\\frontend\\node_modules\\@next\\swc-win32-x64-msvc\\next-swc.win32-x64-msvc.node'
+19 error }
+20 error
+20 error The operation was rejected by your operating system.
+20 error It's possible that the file was already in use (by a text editor or antivirus),
+20 error or that you lack permissions to access it.
+20 error
+20 error If you believe this might be a permissions issue, please double-check the
+20 error permissions of the file and its containing directories, or try running
+20 error the command again as root/Administrator.
+21 verbose cwd D:\self\zama\zama_template\WhatsTheWeather\frontend
+22 verbose os Windows_NT 10.0.26100
+23 verbose node v22.14.0
+24 verbose npm  v10.9.2
+25 verbose exit -4048
+26 verbose code -4048
+27 error A complete log of this run can be found in: D:\self\zama\zama_template\WhatsTheWeather\frontend\.npm-cache\_logs\2025-09-30T04_17_55_256Z-debug-0.log

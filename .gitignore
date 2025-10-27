@@ -1,0 +1,36 @@
+﻿# Dependencies
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+frontend/.next/
+frontend/out/
+
+# Build outputs
+dist/
+build/
+
+# Hardhat / Typechain
+artifacts/
+cache/
+backend/artifacts/
+backend/cache/
+
+# Testing
+coverage/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
